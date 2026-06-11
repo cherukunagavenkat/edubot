@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.chroma/
+data/index/
+.streamlit/secrets.toml
+*.egg-info/
+.pytest_cache/
+.DS_Store
